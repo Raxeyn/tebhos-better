@@ -1,0 +1,13 @@
+/**
+ * @name Lavanta
+ * @author Bexy
+ * @version 1.0.0
+ * @description Açık renk, yumuşak lila.
+ * @colors #f6f3fc #241c38 #6d45c4
+ */
+:root {
+  --bexy-base: #f6f3fc;
+  --bexy-text: #241c38;
+  --bexy-accent: #6d45c4;
+  --bexy-on-accent: #ffffff;
+}

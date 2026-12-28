@@ -1,0 +1,13 @@
+/**
+ * @name Kutup
+ * @author Bexy
+ * @version 1.0.0
+ * @description Soğuk mavi-gri, sakin tonlar.
+ * @colors #1f2937 #e8eff7 #7fd1e8
+ */
+:root {
+  --bexy-base: #1f2937;
+  --bexy-text: #e8eff7;
+  --bexy-accent: #7fd1e8;
+  --bexy-on-accent: #062029;
+}

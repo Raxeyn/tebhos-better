@@ -1,0 +1,13 @@
+/**
+ * @name Gün Batımı
+ * @author Bexy
+ * @version 1.0.0
+ * @description Bordo zemin, turuncu ışık.
+ * @colors #231018 #ffeee6 #ff9a4d
+ */
+:root {
+  --bexy-base: #231018;
+  --bexy-text: #ffeee6;
+  --bexy-accent: #ff9a4d;
+  --bexy-on-accent: #2d1200;
+}

@@ -1,0 +1,13 @@
+/**
+ * @name Orman
+ * @author Bexy
+ * @version 1.0.0
+ * @description Yosun yeşili ve bal sarısı.
+ * @colors #10190f #ecf2e4 #d9b44a
+ */
+:root {
+  --bexy-base: #10190f;
+  --bexy-text: #ecf2e4;
+  --bexy-accent: #d9b44a;
+  --bexy-on-accent: #241a00;
+}

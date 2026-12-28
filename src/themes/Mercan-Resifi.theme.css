@@ -1,0 +1,13 @@
+/**
+ * @name Mercan Resifi
+ * @author Bexy
+ * @version 1.0.0
+ * @description Koyu petrol zemin, mercan vurgu.
+ * @colors #0c1a1f #eaf4f1 #ff7a5c
+ */
+:root {
+  --bexy-base: #0c1a1f;
+  --bexy-text: #eaf4f1;
+  --bexy-accent: #ff7a5c;
+  --bexy-on-accent: #22100b;
+}

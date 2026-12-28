@@ -1,0 +1,21 @@
+{
+  "name": "bexy-desktop",
+  "productName": "Bexy",
+  "version": "1.0.0",
+  "description": "TEBHOS'u Bexy ile açan masaüstü uygulaması",
+  "author": "Raxeyn",
+  "license": "MIT",
+  "main": "main.js",
+  "scripts": { "start": "electron .", "dist": "electron-builder --publish never" },
+  "devDependencies": { "electron": "^45.8.2", "electron-builder": "^26.18.0" },
+  "build": {
+    "appId": "app.bexy.desktop",
+    "files": ["main.js", "preload.js", "icon.png"],
+    "directories": { "output": "out" },
+    "artifactName": "Bexy-${os}-${arch}.${ext}",
+    "icon": "icon.png",
+    "win": { "target": ["nsis"] },
+    "linux": { "target": ["AppImage"], "category": "Network" },
+    "nsis": { "oneClick": false, "allowToChangeInstallationDirectory": true }
+  }
+}

@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bexy: TEBHOS için eklenti ve tema</title>
+<meta name="description" content="Bexy, TEBHOS'a eklenti, tema, arka plan ve özel CSS ekler. Bilgisayarda ve telefonda çalışır.">
+<link rel="icon" href="icon.svg"><link rel="stylesheet" href="site.css">
+</head>
+<body>
+<header class="top"><a class="logo" href="#ust"><img src="icon.svg" alt="" width="34" height="34">Bexy</a>
+<nav><a href="#temalar">Temalar</a><a href="#eklentiler">Eklentiler</a><a href="#indir">İndir</a><a href="https://github.com/Raxeyn/tebhos-better">Kaynak kod</a></nav></header>
+<main id="ust">
+<section class="hero">
+<div><h1>TEBHOS'u kendine benzet.</h1><p>Eklentiler, temalar, hareketli arka planlar ve özel CSS. Hepsi tek panelde, bilgisayarında ve telefonunda.</p><a class="cta" href="#indir">Bexy'yi indir</a></div>
+<div class="demo" id="demo" aria-label="Örnek sohbet önizlemesi" role="img"><div class="rail"><i></i><i></i><i></i></div><div class="side"><b>Oyun gecesi</b><span class="on"># genel</span><span># ekip-ara</span><span># müzik</span></div>
+<div class="chat"><p><b>Ece</b>Akşam oyuna giren var mı?</p><p><b>Mert</b>Ben varım, 21:00 uygun mu?</p><p class="me"><b>Sen</b>Uygun. Yeni temam nasıl?</p><div class="box">#genel kanalına yaz</div></div></div>
+</section>
+<section id="temalar"><h2>Bir tema seç, bu sayfa da değişsin</h2><p class="lead">Her tema üç renkten oluşur, kalanını Bexy hesaplar. Kendi üç rengini de verebilirsin.</p>
+<div class="themes" id="themes"></div>
+<div class="tune"><label>Zemin <input type="color" id="b"></label><label>Yazı <input type="color" id="t"></label><label>Vurgu <input type="color" id="a"></label><button id="bgbtn" aria-pressed="false">Arka plan geçişi</button></div></section>
+<section id="eklentiler"><h2>Kurulu gelen eklentiler</h2><p class="lead">İhtiyacın olanı aç, kalanı kapalı dursun. Çoğunun kendi ayarları var.</p><dl id="plugins"></dl></section>
+<section id="indir"><h2>Cihazına göre kur</h2>
+<div class="get">
+<article><h3>Windows</h3><p>Bexy'yi ayrı bir uygulama olarak kurar. Resmî TEBHOS uygulaman olduğu gibi kalır.</p><a href="https://github.com/Raxeyn/tebhos-better/releases/latest">Kurulum dosyasını al</a></article>
+<article><h3>Android</h3><p>APK'yı indir, açılan uyarıda bu kaynağa izin ver ve kur.</p><a href="https://github.com/Raxeyn/tebhos-better/releases/latest">APK'yı al</a></article>
+<article><h3>iPhone ve iPad</h3><p>App Store'dan Userscripts uygulamasını kur, Safari'de aç, sonra betiği ekle.</p><a href="https://raw.githubusercontent.com/Raxeyn/tebhos-better/main/dist/bexy.user.js">Betiği aç</a></article>
+<article><h3>Tarayıcı</h3><p>Chrome, Edge, Firefox ya da Opera'da Tampermonkey kuruluysa tek tıkla eklenir.</p><a href="https://raw.githubusercontent.com/Raxeyn/tebhos-better/main/dist/bexy.user.js">Betiği ekle</a></article>
+</div></section>
+<section class="dev"><div><h2>Eklenti yazmak kolay</h2><p class="lead">BetterDiscord eklentisi yazdıysan biçimi tanırsın. Dosyayı panelden yükle, aç, bitti.</p><p class="lead">Eklentiler hesabına tam erişimle çalışır. Yalnızca güvendiğin kişilerin kodunu yükle.</p><a href="https://github.com/Raxeyn/tebhos-better/blob/main/docs/EKLENTI-YAZMA.md">Eklenti rehberi</a></div>
+<pre tabindex="0"><code>/**
+ * @name Selamcı
+ * @author Sen
+ * @version 1.0.0
+ * @description Yeni mesajda bildirim gösterir.
+ */
+module.exports = class {
+  start() {
+    BexyApi.Tebhos.onMessage((m) =&gt; {
+      if (m.text.includes("selam"))
+        BexyApi.UI.showToast(m.authorName + " selam verdi");
+    });
+  }
+  stop() {}
+};</code></pre></section>
+</main>
+<footer>Bexy bağımsız bir topluluk projesidir. TEBHOS ve BetterDiscord ile bağlantısı yoktur. MIT lisanslı.</footer>
+<script src="catalog.js"></script><script src="site.js"></script>
+</body></html>
