@@ -56,6 +56,7 @@ assert.equal(await p.evaluate(() => [...document.querySelectorAll("style[data-be
 await p.evaluate(() => BexyApi.Themes.enable("Orman"));
 assert.equal(await v(p, "--bexy-base"), "#10190f"); const forest = await bg(p, ".chat"); await p.evaluate(() => BexyApi.Themes.enable("Lavanta")); assert.notEqual(await bg(p, ".chat"), forest);
 assert.equal(await p.evaluate(() => BexyApi.Themes.isEnabled("Orman")), false); ok("temalar uygulanıyor, aynı anda bir tane");
+assert.deepEqual(await p.evaluate(() => { const c = getComputedStyle(cta); return [c.backgroundColor, c.color]; }), ["rgb(109, 69, 196)", "rgb(255, 255, 255)"]); ok("vurgu rengi üstündeki yazı okunuyor");
 await p.evaluate(() => BexyApi.Themes.disable("Lavanta")); assert.equal(await bg(p, ".chat"), "rgb(26, 26, 31)"); ok("tema kapanınca TEBHOS renkleri geri geliyor");
 
 await p.keyboard.press("Alt+b"); await p.click("[data-tab=look]"); await p.click("text=Renk geçişi"); await p.waitForTimeout(100);

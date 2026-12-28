@@ -33,11 +33,12 @@ const mapping = [
   ...Object.entries(mods).map(([k, n]) => `--${k}:color-mix(in srgb,var(--bexy-text) ${n}%,transparent)${I}`),
 ].join("");
 const accents = [
-  ...["brand-primary", "brand-primary-fill", "accent-primary", "button-primary-fill"].map((k) => `--${k}:var(--bexy-accent)${I}`),
+  ...["brand-primary", "accent-primary", "button-primary-fill"].map((k) => `--${k}:var(--bexy-accent)${I}`),
   ...["brand-secondary", "brand-primary-pressed", "brand-primary-shade", "button-primary-active-fill"].map((k) => `--${k}:color-mix(in srgb,var(--bexy-accent) 82%,#000)${I}`),
   ...["brand-primary-light", "text-link", "markup-link-color", "markup-mention-text"].map((k) => `--${k}:color-mix(in srgb,var(--bexy-accent) 78%,var(--bexy-text))${I}`),
   `--markup-mention-fill:color-mix(in srgb,var(--bexy-accent) 20%,transparent)${I}`,
-  ...["button-primary-text", "text-on-brand-primary", "brand-primary-foreground"].map((k) => `--${k}:var(--bexy-on-accent)${I}`),
+  // TEBHOS'ta brand-primary-fill zemin değil, marka rengi üstündeki yazıdır.
+  ...["brand-primary-fill", "button-primary-text", "text-on-brand-primary", "brand-primary-foreground"].map((k) => `--${k}:var(--bexy-on-accent)${I}`),
 ].join("");
 // Pencere, menü ve ipuçları arka plan açıkken de okunur kalsın diye opak tutulur.
 const overlays = ["Modals", "Modal", "ContextMenu", "PopoverPopout", "Tooltip", "Sheet", "Toasts", "ExpressionPickerPopout", "Autocomplete"].map((m) => `html.bexy-on [class*="${m}.module__"]`).join(",");
