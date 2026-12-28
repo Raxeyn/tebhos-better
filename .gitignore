@@ -1,0 +1,9 @@
+node_modules/
+extension/bexy.js
+desktop/preload.js
+android/app/src/main/assets/bexy.js
+android/.gradle/
+build/
+desktop/out/
+tests/shots/
+desktop/package-lock.json

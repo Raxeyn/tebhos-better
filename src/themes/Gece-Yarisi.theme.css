@@ -1,0 +1,13 @@
+/**
+ * @name Gece Yarısı
+ * @author Bexy
+ * @version 1.0.0
+ * @description Tam siyah. OLED ekranda pil dostu.
+ * @colors #000000 #ececf1 #8ab4ff
+ */
+:root {
+  --bexy-base: #000000;
+  --bexy-text: #ececf1;
+  --bexy-accent: #8ab4ff;
+  --bexy-on-accent: #08142b;
+}

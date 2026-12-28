@@ -1,0 +1,13 @@
+/**
+ * @name Kahve
+ * @author Bexy
+ * @version 1.0.0
+ * @description Kavrulmuş kahve ve krema.
+ * @colors #1f1612 #f5e9dc #e0a46c
+ */
+:root {
+  --bexy-base: #1f1612;
+  --bexy-text: #f5e9dc;
+  --bexy-accent: #e0a46c;
+  --bexy-on-accent: #2a1503;
+}

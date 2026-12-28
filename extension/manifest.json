@@ -1,0 +1,28 @@
+{
+  "manifest_version": 3,
+  "name": "Bexy",
+  "version": "1.0.0",
+  "description": "TEBHOS için eklenti, tema ve özelleştirme",
+  "icons": {
+    "128": "icon.png"
+  },
+  "minimum_chrome_version": "111",
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "bexy@raxeyn.github",
+      "strict_min_version": "128.0"
+    }
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://tebhos.com/*"
+      ],
+      "js": [
+        "bexy.js"
+      ],
+      "run_at": "document_start",
+      "world": "MAIN"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+/**
+ * @name Neon Sokak
+ * @author Bexy
+ * @version 1.0.0
+ * @description Mor gece, parlak pembe.
+ * @colors #150c24 #f6ecff #ff5fc4
+ */
+:root {
+  --bexy-base: #150c24;
+  --bexy-text: #f6ecff;
+  --bexy-accent: #ff5fc4;
+  --bexy-on-accent: #2d0320;
+}
+
+[class*="ChannelItem.module__channelItemSelected___"] { box-shadow: inset 3px 0 0 var(--bexy-accent); }
